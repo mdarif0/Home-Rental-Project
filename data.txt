@@ -1,0 +1,91 @@
+﻿         day 1
+
+/* i have  done this 
+    a. list of the task that i have to do tommorrow..
+    1.complete  the ui design add some form and some servises and about section .
+    2. add javascript page  and see the tutiorial that how does it works ..
+    3. after comleteing it add sql database .. for this part see u tube take the help of chatgpt and complete 
+    the project any how after cross check it that every thing is ok or not 
+    4. try to comlete the project within the weeek or three days 
+    5. take the help of all the resorces that u have and host this website any how.
+*/   
+                    Day 2
+add header, middle section, footer  with the help of div {done}
+add some content {done}
+design with css {done but half}
+/// /   /   /   /   /   /   /   /   /   /   
+ created header footer and main section 
+ after that addedd some contact 
+ worked on header section displayed in all the line 
+ added some content in the main section 
+ and diplyed the footer section also 
+
+ \  /   /   /   /   /   //  /   /   /   /   /   /   /   /   /   /   
+  now the task is that work on every section each by each 
+  like first header than main section and than footer 
+  header ko click able banana hai 
+  and main section ko achhe se design karna hai div de kar like ek idhar and sura dusre side me 
+
+  add some contant 
+   work on footer section and than header wala sara part add karke complete karna hai
+
+
+   /    /   /   /   /       /   /   /       /   /   /       /   /   /   /   /   /   /   
+    abbhi div ko create kiye hai and then ab usko thoda acche se assamble karna hai and then padding and margin bhi add karke 
+    fir badhiya photos download karna hai or uspe photo ke sath notes usi div me fit kaarna hai 
+.... add some more section like 
+     contact 
+     about 
+     /  /   /   /   /       /   //  /   /   /               /   /       /   /       /   /   /   \
+      aaj badhiya sa kaam hua hai contact and footer section add hogya hai ab main section me 
+      jo bhi data add karna hai usko add karke edit badhiya se karna hai and an kuch image and data dalna hai usme and header is also good 
+
+      ..    .   .   .   .   .   .   .   .   .   .   
+       kuch pages add karna hai jaise ki contact and about page and usko bass link karna hai 
+
+        that's all in this page 
+
+
+
+        .   /   .   /   .   /   .   /   .       .   /   .   /   .   /   .
+        today i have worked on it and added all 6 container and then addedd some button and contant section now it over for the first page
+        and the next work are given below 
+        ...create a good and attractibve service page 
+        ...contact and about page also 
+        ...add some features and the next work is data base .
+        ////    /   /   /   /   //      /   /   /   /   /   /   /   /   //  /   /   /   
+
+        this work has been done almost but the main work iss 
+
+        / not getting responce from button that is the submit button of the contact page 
+        / work on the submit page then add one or two more pages 
+        / after that add database from sql server add one table just for contact section and then run it 
+        / after push to githubb and try to run it live
+        /// /   /   /   /   /   /   /   /   //  /       /   /   /       /   /   /   /   
+
+        all done for frontend dev..
+        // now its time to add database or check the tutorial for how to connect any excel that we can recieve the data from the form 
+        // next is get a certain confirmation mail to the client for the responce .
+        // in future u can add here a fedback form that held the feedback ofthe client and rating also..
+        // add login page or sign up page ..
+        add a table of login and sign up page for the users..
+
+        /   /   /   /   /   /   /   /   /   /   /   /   /   /   /   /   //  /   /   /   /   
+         
+         today i worked on its data base its successfully working also firstly i have created database and then i created a table after that 
+         wrote a sql query of insert command tand that successfully working also after that added some another funtion just like grid but i commented it becausee of some reason and i dont want to 
+         add to display my data to the  user so i commented it 
+
+         /  /   /   //      /   //////////////////////////////////////////////
+
+          now i have searched on internnet for api and the next task is work on the api that help u to increase your knowledge 
+          add api to this project after that build it and push on git hub as well as try to diploy and host live to this project and add this project to 
+          linkdin also .. 
+             tommorow task add api and try to run it 
+
+             \  \   \   \   \       \   \   \   \   \   \   \\  \   \   \       \   \
+
+             the task has been finished all the function is working properly and now the main task is that get any solution to host it if 
+             i need to buys the server than i have to take that action also ..
+             database is woring properly and now the main ttask is that get the hosting website and then host it for public..  
+
